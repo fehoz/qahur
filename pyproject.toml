@@ -1,0 +1,4 @@
+[project]
+name = "qahur"
+version = "0.1.0"
+description = "qahur: compact text utility for entropy est (python)"
